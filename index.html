@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pigwidgeon, le facteur de Poudlard</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #000; font-family: system-ui, sans-serif; }
+  #overlay { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+             gap: 14px; padding: 16px; background: rgba(0,0,0,.85); color: #fff; text-align: center; z-index: 10; }
+  #overlay p { max-width: 560px; line-height: 1.5; margin: 0; }
+  #overlay .small { opacity: .7; font-size: 14px; }
+  #start { font-size: 20px; padding: 12px 28px; border: 0; border-radius: 8px; background: #e1611e; color: #fff; cursor: pointer; }
+</style>
+
+<!-- Carte d'import : des noms courts pour les bibliothèques du CDN (versions figées) -->
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.0/examples/jsm/",
+  "@mediapipe/tasks-vision": "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.0.1/vision_bundle.mjs"
+} }
+</script>
+</head>
+<body>
+<div id="overlay">
+  <h1>Voici Pigwidgeon !</h1>
+  <p><b>Attention : il a peur des bruits forts.<br>
+     Si tu l'effraies plus d'une fois, Poudlard refusera ta candidature !</b></p>
+  <p>🤏 Pince le pouce et l'index : il se pose sur ton doigt.<br>
+     🖐️ Fais-lui coucou, paume face à la caméra : il va chercher ton courrier (ou touche L).<br>
+     ✊ Ferme la main sur la lettre pour l'ouvrir (ou Espace).</p>
+  <p class="small">Mets un casque pour entendre son chant tourner autour de toi.</p>
+  <button id="start">Démarrer</button>
+  <p id="status"></p>
+</div>
+
+<!-- Tout le programme part de main.js, qui importe les autres modules -->
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
