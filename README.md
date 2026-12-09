@@ -37,6 +37,6 @@ Le projet suit la chaîne multimédia, de l'acquisition au rendu :
 - **Son** : le chant de l'oiseau est synthétisé et spatialisé sur sa position ; les effets
   sonores de fin sont des fichiers MP3.
 - **Logique** : une machine à états gère l'histoire du courrier
-  (en vol → parti → retour → lettre livrée → lettre ouverte).
+  (libre → parti → retour → lettre livrée → lettre ouverte).
 
-Tous les réglages (seuils, durées, distances) sont regroupés dans `js/config.js`.
+Les principaux réglages (seuils, durées, distances) sont regroupés dans `js/config.js`.
